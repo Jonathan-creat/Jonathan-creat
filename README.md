@@ -1,45 +1,52 @@
-# Hello, World! 👋
+# Jonathan Osei Kwaku
 
-## Who Am I?
+### Computer Engineering Student \| Aspiring Engineering Entrepreneur
 
-I'm Jonathan Osei Kwaku, an upcoming Machine Learning Engineer with a passion for building innovative solutions and solving complex problems. I thrive on turning ideas into reality through code, and I'm constantly seeking new challenges to push my boundaries and grow as a developer.
+I am an engineering enthusiast interested in designing, developing, and
+building technologies that solve practical problems.
 
-When I'm not coding, you'll find me eating.
+My long-term vision is to establish an engineering firm focused on
+**making machinery, industrial equipment, and engineering tools more
+affordable and accessible**, particularly through innovative design,
+local manufacturing, and intelligent engineering.
 
-## Skills & Expertise
+------------------------------------------------------------------------
 
-<img src="https://github-readme-stats.vercel.app/api?username=your-github-username&show_icons=true&theme=radical" align="right" width="380">
+### Areas of Interest
 
-**Languages:** Python, C++, R.
+-   **Engineering & Manufacturing** --- Machinery design, product
+    development, and industrial engineering.
+-   **Artificial Intelligence** --- Machine learning and intelligent
+    systems.
+-   **Embedded Systems** --- Microcontrollers, electronics, and
+    hardware-software integration.
+-   **Automation & Robotics** --- Industrial automation and intelligent
+    machinery.
+-   **CAD & Engineering Design** --- 3D modelling, prototyping, and
+    mechanical design.
 
-**Web Development:** HTML, CSS.
+### Technologies & Tools
 
-**Databases:** [List databases you've worked with, e.g., MongoDB, MySQL, PostgreSQL, etc.]
+-   **Languages:** Python, C++, Java
+-   **Hardware:** ESP32, Arduino, microcontrollers
+-   **Design:** AutoCAD, CAD modelling
+-   **Development:** Git, GitHub, Linux
 
-**Tools & Frameworks:** Git, Annaconda[Data Science tool].
+### Current Direction
 
-**Other Skills:** [List any other relevant skills, e.g., data analysis, machine learning, UI/UX design, etc.]
+I am developing my engineering foundation through practical projects,
+experimentation, and continuous learning across hardware and software
+disciplines.
 
-## GitHub Contributions
+### The Bigger Vision
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=your-github-username&theme=radical)
+I believe engineering innovation should not be limited by the high cost
+of machinery and equipment.
 
-As you can see from my GitHub streak, I'm an active contributor to the open-source community. I believe in the power of collaboration and continuously strive to learn and grow through my contributions.
+My ambition is to build an engineering company that designs and
+manufactures cost-effective alternatives to expensive machinery and
+tools, making engineering capabilities more accessible.
 
-## Notable Projects
+------------------------------------------------------------------------
 
-Here are some of the projects I'm particularly proud of:
-
-- [Project 1 Name](https://github.com/your-username/project1-repo): [Brief description of the project, its purpose, and key features]
-- [Project 2 Name](https://github.com/your-username/project2-repo): [Brief description of the project, its purpose, and key features]
-- [Project 3 Name](https://github.com/your-username/project3-repo): [Brief description of the project, its purpose, and key features]
-
-## Let's Connect!
-
-I'm always excited to collaborate on new projects, discuss ideas, or simply connect with fellow tech enthusiasts. Feel free to reach out to me:
-
-- **Email:** kwakujohnathan@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/johnathan-kwaku-25a96b306p
-- **Twitter:** https://x.com/K34265Kwaku?t=2lSvoJkflC1C4cLCQBOOSw&s=09
-
-Let's build something amazing together! 🚀
+**Design. Engineer. Manufacture. Innovate.**
